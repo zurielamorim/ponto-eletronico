@@ -144,4 +144,6 @@ docker compose exec app php artisan config:clear
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT.
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
+
+Baseado no sistema original da iLAB4 (2021), também sob licença MIT.
